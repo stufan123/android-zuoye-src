@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp"
+    android:gravity="start|center_vertical">
+
+    <!-- 头像 -->
+    <ImageView
+        android:id="@+id/iv_msg_avatar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_avatar_placeholder"
+        android:scaleType="centerCrop"
+        android:background="@drawable/bg_card"
+        android:layout_marginEnd="8dp"/>
+
+    <!-- 消息气泡 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:maxWidth="280dp">
+
+        <!-- 文字消息 -->
+        <TextView
+            android:id="@+id/tv_msg_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_bubble_left"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary"
+            android:visibility="visible"
+            android:maxWidth="280dp"
+            android:maxLines="100"
+            android:ellipsize="none"
+            android:hyphenationFrequency="normal"
+            android:breakStrategy="high_quality"/>
+
+        <!-- 图片/视频缩略图 -->
+        <ImageView
+            android:id="@+id/iv_msg_thumb"
+            android:layout_width="120dp"
+            android:layout_height="80dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_card"
+            android:visibility="gone"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <!-- Logo区域 -->
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_avatar_placeholder"
+        android:layout_marginBottom="48dp"
+        android:background="@drawable/bg_card"
+        android:padding="16dp"/>
+
+    <!-- 账号输入框 -->
+    <EditText
+        android:id="@+id/et_account"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="账号"
+        android:background="@drawable/bg_edittext"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textSize="16sp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
+        android:layout_marginBottom="16dp"
+        android:drawableStart="@drawable/ic_avatar_placeholder"
+        android:drawablePadding="12dp"
+        android:drawableTint="@color/text_hint"/>
+
+    <!-- 密码输入框 -->
+    <EditText
+        android:id="@+id/et_password"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="密码"
+        android:inputType="textPassword"
+        android:background="@drawable/bg_edittext"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textSize="16sp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
+        android:layout_marginBottom="32dp"
+        android:drawableStart="@drawable/ic_avatar_placeholder"
+        android:drawablePadding="12dp"
+        android:drawableTint="@color/text_hint"/>
+
+    <!-- 注册按钮 -->
+    <Button
+        android:id="@+id/btn_register"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="注册"
+        android:background="@drawable/bg_button_primary"
+        android:textColor="@color/text_white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:elevation="2dp"/>
+
+</LinearLayout>

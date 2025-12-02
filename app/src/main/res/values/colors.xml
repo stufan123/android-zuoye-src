@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调 - QQ蓝色 -->
+    <color name="primary_blue">#12B7F5</color>
+    <color name="primary_blue_dark">#0FA3D9</color>
+    <color name="primary_blue_light">#5BC5F0</color>
+    
+    <!-- 背景色 -->
+    <color name="background_light">#F5F5F5</color>
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_gray">#E8E8E8</color>
+    
+    <!-- 文字颜色 -->
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="text_white">#FFFFFF</color>
+    
+    <!-- 分割线 -->
+    <color name="divider">#E0E0E0</color>
+    
+    <!-- 按钮颜色 -->
+    <color name="button_primary">#12B7F5</color>
+    <color name="button_primary_pressed">#0FA3D9</color>
+    <color name="button_secondary">#F0F0F0</color>
+    
+    <!-- 消息气泡 -->
+    <color name="bubble_left">#FFFFFF</color>
+    <color name="bubble_right">#95EC69</color>
+    
+    <!-- 选中状态 -->
+    <color name="selected">#E3F2FD</color>
+</resources>
+
+
+
+
+
+
+
+
